@@ -1,3 +1,3 @@
-`C
+```c
 int smth(void);
-`
+```
